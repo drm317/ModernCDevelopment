@@ -1,0 +1,1 @@
+{"version":"0.2.0","configurations":[{"name":"Debug C application","type":"cppdbg","request":"launch","program":"${workspaceFolder}/build/debug/app","cwd":"${workspaceFolder}","MIMode":"gdb","miDebuggerPath":"/usr/bin/gdb","preLaunchTask":"Build debug"}]}

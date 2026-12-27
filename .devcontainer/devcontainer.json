@@ -1,0 +1,8 @@
+{
+  "name": "Modern C Development",
+  "build": {"dockerfile": "Dockerfile"},
+  "remoteUser": "developer",
+  "runArgs": ["--cap-add=SYS_PTRACE"],
+  "customizations": {"vscode": {"extensions": ["llvm-vs-code-extensions.vscode-clangd", "ms-vscode.cmake-tools", "ms-vscode.cpptools"], "settings": {"C_Cpp.intelliSenseEngine": "disabled", "cmake.useCMakePresets": "always", "clangd.arguments": ["--compile-commands-dir=build/debug"], "[c]": {"editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd", "editor.formatOnSave": true}}}},
+  "postCreateCommand": "cmake --preset debug && cmake --build --preset debug && ctest --preset debug"
+}
